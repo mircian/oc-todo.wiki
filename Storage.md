@@ -50,7 +50,7 @@ Will save the given data to the DB. If no item exists it will create a new item,
 
 #### Methods 
 
-`Store.prototype.save = function (updateData: object, callback: function, id: number) {`
+`Store.prototype.save = function (updateData: object, callback: function, id: number)`
 
 #### Examples
 `this.storage.save({title: "New title"}, callback, 34);`

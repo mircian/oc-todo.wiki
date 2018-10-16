@@ -113,3 +113,20 @@ Finishes the item editing mode successfully.
 #### Examples
 
 `this.Controller.editItemSave( 34, 'Updated title' );`
+
+***
+
+### editItemCancel
+
+Cancels the item editing mode.
+
+#### Parameters
+
+`id` The id of the item being edited.
+#### Methods
+
+`Controller.prototype.editItemCancel = function (id: number|string)`
+
+#### Example
+
+`this.Controller.editItemCancel( 34 );`

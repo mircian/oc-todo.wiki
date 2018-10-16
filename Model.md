@@ -107,3 +107,23 @@ self.model.remove( 34, function () {
 ```
 
 ***
+
+### removeAll
+Will remove ALL data from storage.
+
+#### Parameters
+`callback` The callback to fire when the storage is wiped.
+
+#### Methods
+
+`Model.prototype.removeAll = function (callback: function)`
+
+#### Example
+
+```
+self.model.removeAll( function() {
+    alert( 'Storage wiped!' );
+});
+```
+
+***

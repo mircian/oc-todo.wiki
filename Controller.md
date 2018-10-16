@@ -130,3 +130,51 @@ Cancels the item editing mode.
 #### Example
 
 `this.Controller.editItemCancel( 34 );`
+
+***
+
+### removeItem
+
+By giving it an ID it'll find the DOM element matching that ID, remove it from the DOM and also remove it from storage.
+
+#### Parameters
+
+`id` The ID of the item to remove from the DOM and storage
+#### Methods
+
+`Controller.prototype.removeItem = function (id: number|string)`
+
+#### Example
+
+`this.Controller.removeItem( 34 );`
+
+### removeCompletedItems
+Will remove all completed items from the DOM and storage.
+
+#### Example
+
+`this.Controller.removeCompletedItems();`
+
+***
+
+### toggleComplete
+Give it an ID of a model and a checkbox and it will update the item in storage based on the checkbox's state.
+
+#### Parameters
+
+`id` The ID of the element to complete or uncomplete
+
+`completed` Whether to mark it as completed or not
+
+`silent` (optional) Prevent re-filtering the todo items
+
+#### Methods
+
+`Controller.prototype.toggleComplete = function (id: number, completed: boolean, silent: boolean)`
+
+#### Examples
+
+`Controller.toggleComplete(34, true)`
+
+***
+

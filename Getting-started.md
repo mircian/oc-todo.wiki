@@ -18,6 +18,8 @@ In order to run the tests you'll need to open /test/SpecRunner.html in your brow
 
 ## API
 
+[Storage](https://github.com/mircian/oc-todo/wiki/Storage)
 
+[Model](https://github.com/mircian/oc-todo/wiki/Model)
 
 [Performance audit](https://github.com/mircian/oc-todo/wiki/Performance-audit)

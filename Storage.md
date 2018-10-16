@@ -79,7 +79,7 @@ Generates and returns a new, unique id to be used when inserting. It checks exis
 
 #### Methods 
 
-`Store.prototype.remove = function (id: number, callback: function) {`
+`Store.prototype.remove = function (id: number, callback: function)`
 
 #### Examples
 `this.storage.remove(34, callback);`

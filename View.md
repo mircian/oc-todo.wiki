@@ -1,4 +1,4 @@
-View that abstracts away the browser's DOM completely. It has two simple entry points:
+View that abstracts away the browser's DOM completely. It has two simple entry points bind & render
 
 ### bind
 
@@ -21,3 +21,27 @@ self.view.bind('newTodo', function (title) {
 	self.addItem(title);
 });
 ```
+
+***
+
+
+### render
+
+Renders the given command with the options
+
+#### Parameters
+
+`viewCmd` The name of the view command to be rendered
+
+`parameter` The options to be passed.
+
+#### Methods
+
+`View.prototype.render = function (viewCmd: string, parameter: object)`
+
+#### Example
+
+```
+self.view.render('showEntries', { completed: true });
+```
+

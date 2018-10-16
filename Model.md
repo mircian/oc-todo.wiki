@@ -85,3 +85,25 @@ self.model.update(id, {title: title}, function () {
 ```
 
 ***
+
+### remove
+Removes a model from storage
+
+#### Parameters
+`id` The ID of the model to remove
+
+`callback` The callback to fire when the removal is complete.
+
+#### Methods
+
+`Model.prototype.remove = function (id: number, callback: function)`
+
+#### Example
+
+```
+self.model.remove( 34, function () {
+	// Remove item from DOM.
+});
+```
+
+***

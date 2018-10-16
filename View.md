@@ -1,4 +1,4 @@
-View that abstracts away the browser's DOM completely. It has two simple entry points bind & render
+View that abstracts away the browser's DOM completely. It has two simple entry points [bind](https://github.com/mircian/oc-todo/wiki/View#bind) & [render](https://github.com/mircian/oc-todo/wiki/View#render)
 
 ### bind
 

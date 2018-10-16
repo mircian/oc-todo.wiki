@@ -22,4 +22,3 @@ In order to run the tests you'll need to open /test/SpecRunner.html in your brow
 
 [Model](https://github.com/mircian/oc-todo/wiki/Model)
 
-[Performance audit](https://github.com/mircian/oc-todo/wiki/Performance-audit)

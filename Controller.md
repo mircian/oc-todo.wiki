@@ -178,3 +178,21 @@ Give it an ID of a model and a checkbox and it will update the item in storage b
 
 ***
 
+
+### toggleAll
+Will toggle ALL checkboxes' on/off state and completeness of models.
+
+#### Parameters
+
+`completed` Whether to mark it as completed or not
+
+#### Methods
+
+`Controller.prototype.toggleAll = function (completed: boolean)`
+
+#### Examples
+
+`Controller.toggleAll(true)`
+
+***
+
